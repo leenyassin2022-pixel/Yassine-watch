@@ -1,0 +1,345 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>YASSINE Watch Est — Time in Motion</title>
+<meta name="description" content="YASSINE Watch Est. Distinctive watches and timeless style, crafted in Bekaa, Lebanon.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Syne:wght@600;700;800&family=Inter:wght@300;400;500&family=Cormorant+Garamond:ital,wght@1,400;1,500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<!-- ===================== PRELOADER ===================== -->
+<div id="preloader" aria-hidden="true">
+  <div class="pl-stage">
+    <svg viewBox="0 0 260 260">
+      <circle class="pl-pivot-ring" cx="130" cy="130" r="70" fill="none" stroke="var(--hairline)" stroke-width="1"/>
+      <g class="pl-hand-hour" style="transform-origin:130px 130px;">
+        <polygon points="130,130 118,72 130,58 142,72" fill="var(--ink)"/>
+      </g>
+      <g class="pl-hand-min" style="transform-origin:130px 130px;">
+        <polygon points="130,130 121,40 130,26 139,40" fill="var(--ink)"/>
+      </g>
+      <circle cx="130" cy="130" r="5.5" fill="none" stroke="var(--ink)" stroke-width="1.5"/>
+      <circle cx="130" cy="130" r="1.6" fill="var(--ink)"/>
+    </svg>
+    <div class="pl-wordmark">
+      <div class="wm-brand">YASSINE</div>
+      <div class="wm-sub">watch est</div>
+    </div>
+  </div>
+</div>
+
+<!-- ===================== FIXED CHROME ===================== -->
+<div id="chrome">
+  <div class="chrome-top">
+    <div class="time-mark" aria-hidden="true">
+      <svg viewBox="0 0 40 40">
+        <circle cx="20" cy="20" r="18.5" fill="none" stroke="var(--hairline-strong)" stroke-width="1"/>
+        <g class="tm-hand-hour" style="transform-origin:20px 20px;">
+          <polygon points="20,20 17,10 20,6 23,10" fill="var(--metal-bright)"/>
+        </g>
+        <g class="tm-hand-min" style="transform-origin:20px 20px;">
+          <polygon points="20,20 18.4,5 20,2 21.6,5" fill="var(--metal-bright)"/>
+        </g>
+        <circle cx="20" cy="20" r="1.4" fill="var(--metal-bright)"/>
+      </svg>
+    </div>
+    <div class="brand-lockup">YASSINE</div>
+    <button class="menu-toggle" type="button" aria-label="Menu">
+      <span>Menu</span>
+      <span class="mt-line"></span>
+    </button>
+  </div>
+  <div class="loc-tag">Bekaa &middot; Lebanon</div>
+  <div class="progress-rail"><div class="progress-fill"></div></div>
+</div>
+
+<main>
+
+  <!-- ===================== HERO ===================== -->
+  <section id="hero" class="section">
+    <div class="hero-inner">
+      <div class="hero-logo"><img src="public/images/logo-light.png" alt="YASSINE Watch Est"></div>
+      <div class="hero-loc">Bekaa &middot; Lebanon</div>
+    </div>
+    <div class="scroll-cue"><span class="sc-line"></span><span>Scroll</span></div>
+  </section>
+
+  <!-- ===================== 01 — TIME, DEFINED ===================== -->
+  <section id="defined" class="section">
+    <div class="pin-stage">
+      <svg class="defined-watch" viewBox="0 0 300 300" aria-hidden="true">
+        <circle cx="150" cy="150" r="120" fill="none" stroke="var(--hairline-strong)" stroke-width="1.25"/>
+        <circle cx="150" cy="150" r="96" fill="none" stroke="var(--hairline)" stroke-width="1"/>
+        <g stroke="var(--hairline)" stroke-width="1">
+          <line x1="150" y1="34" x2="150" y2="50"/>
+          <line x1="150" y1="250" x2="150" y2="266"/>
+          <line x1="34" y1="150" x2="50" y2="150"/>
+          <line x1="250" y1="150" x2="266" y2="150"/>
+        </g>
+        <g class="def-hand-hour" style="transform-origin:150px 150px;">
+          <polygon points="150,150 138,90 150,72 162,90" fill="var(--ink)"/>
+        </g>
+        <g class="def-hand-min" style="transform-origin:150px 150px;">
+          <polygon points="150,150 140,44 150,26 160,44" fill="var(--metal-bright)"/>
+        </g>
+        <circle cx="150" cy="150" r="6" fill="var(--void)" stroke="var(--ink)" stroke-width="1.5"/>
+      </svg>
+      <div class="defined-type">
+        <h2 class="display-huge"><span>TIME,</span><span>DEFINED.</span></h2>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== 02 — EXPLODED WATCH ===================== -->
+  <section id="exploded" class="section">
+    <div class="pin-stage exploded-stage">
+      <div class="exploded-heading">
+        <span class="eyebrow">Anatomy of a Timepiece</span>
+        <h3 class="serif-accent">Every layer, considered.</h3>
+      </div>
+
+      <div class="exploded-watch" aria-hidden="true">
+
+        <!-- bracelet -->
+        <svg class="layer" data-layer="bracelet" viewBox="0 0 400 400">
+          <g fill="none" stroke="var(--ink-dim)" stroke-width="1">
+            <rect x="150" y="4" width="100" height="18" rx="3"/>
+            <rect x="155" y="26" width="90" height="16" rx="3"/>
+            <rect x="150" y="378" width="100" height="18" rx="3"/>
+            <rect x="155" y="358" width="90" height="16" rx="3"/>
+          </g>
+        </svg>
+
+        <!-- case back -->
+        <svg class="layer" data-layer="caseback" viewBox="0 0 400 400">
+          <circle cx="200" cy="200" r="128" fill="var(--panel-2)" stroke="var(--ink-faint)" stroke-width="1"/>
+          <circle cx="200" cy="200" r="96" fill="none" stroke="var(--ink-faint)" stroke-width="0.75"/>
+          <text x="200" y="204" text-anchor="middle" font-family="Inter" font-size="7" letter-spacing="2" fill="var(--ink-faint)">YASSINE &middot; SWISS MADE</text>
+        </svg>
+
+        <!-- movement -->
+        <svg class="layer" data-layer="movement" viewBox="0 0 400 400">
+          <g fill="none" stroke="var(--metal)" stroke-width="1">
+            <circle cx="200" cy="200" r="112"/>
+            <circle cx="150" cy="170" r="26"/>
+            <circle cx="252" cy="190" r="18"/>
+            <circle cx="200" cy="252" r="22"/>
+            <circle cx="150" cy="170" r="4" fill="var(--metal)"/>
+            <circle cx="252" cy="190" r="3" fill="var(--metal)"/>
+            <circle cx="200" cy="252" r="3.5" fill="var(--metal)"/>
+          </g>
+          <circle cx="200" cy="200" r="6" fill="var(--metal-bright)"/>
+        </svg>
+
+        <!-- case -->
+        <svg class="layer" data-layer="case" viewBox="0 0 400 400">
+          <circle cx="200" cy="200" r="132" fill="none" stroke="var(--ink)" stroke-width="1.5"/>
+          <circle cx="200" cy="200" r="140" fill="none" stroke="var(--hairline)" stroke-width="1"/>
+          <rect x="392" y="188" width="14" height="24" rx="3" fill="none" stroke="var(--ink)" stroke-width="1"/>
+        </svg>
+
+        <!-- dial -->
+        <svg class="layer" data-layer="dial" viewBox="0 0 400 400">
+          <circle cx="200" cy="200" r="118" fill="var(--void)" stroke="var(--hairline-strong)" stroke-width="1"/>
+          <g stroke="var(--ink-dim)" stroke-width="1">
+            <line x1="200" y1="92" x2="200" y2="106"/>
+            <line x1="200" y1="294" x2="200" y2="308"/>
+            <line x1="92" y1="200" x2="106" y2="200"/>
+            <line x1="294" y1="200" x2="308" y2="200"/>
+          </g>
+          <text x="200" y="150" text-anchor="middle" font-family="Syne" font-size="9" letter-spacing="3" fill="var(--metal)">YASSINE</text>
+        </svg>
+
+        <!-- hands -->
+        <svg class="layer" data-layer="hands" viewBox="0 0 400 400">
+          <g style="transform-origin:200px 200px;" transform="rotate(35)">
+            <polygon points="200,200 186,140 200,118 214,140" fill="var(--ink)"/>
+          </g>
+          <g style="transform-origin:200px 200px;" transform="rotate(-70)">
+            <polygon points="200,200 189,90 200,68 211,90" fill="var(--metal-bright)"/>
+          </g>
+          <circle cx="200" cy="200" r="6" fill="var(--void)" stroke="var(--ink)" stroke-width="1.5"/>
+        </svg>
+
+        <!-- crystal -->
+        <svg class="layer" data-layer="crystal" viewBox="0 0 400 400">
+          <circle cx="200" cy="200" r="120" fill="rgba(244,241,234,0.03)" stroke="var(--hairline)" stroke-width="1"/>
+          <path d="M120,120 A150,150 0 0,1 240,96" fill="none" stroke="rgba(244,241,234,0.18)" stroke-width="2" stroke-linecap="round"/>
+        </svg>
+
+      </div>
+
+      <div class="exploded-label" data-for="crystal">Crystal — <span class="serif-accent">sapphire, arched</span></div>
+      <div class="exploded-label" data-for="dial">Dial — <span class="serif-accent">precision, marked</span></div>
+      <div class="exploded-label" data-for="hands">Hands — <span class="serif-accent">the signature form</span></div>
+      <div class="exploded-label" data-for="case">Case — <span class="serif-accent">contour, craft</span></div>
+      <div class="exploded-label" data-for="movement">Movement — <span class="serif-accent">the quiet engine</span></div>
+      <div class="exploded-label" data-for="caseback">Case Back — <span class="serif-accent">detail, unseen</span></div>
+      <div class="exploded-label" data-for="bracelet">Bracelet — <span class="serif-accent">the finishing line</span></div>
+    </div>
+  </section>
+
+  <!-- ===================== 03 — MOVEMENT ===================== -->
+  <section id="movement" class="section">
+    <div class="pin-stage movement-stage">
+      <svg class="movement-visual" viewBox="0 0 400 400" aria-hidden="true">
+        <circle cx="200" cy="200" r="150" fill="none" stroke="var(--hairline)" stroke-width="1"/>
+        <g class="mv-gear-a" style="transform-origin:150px 170px;" fill="none" stroke="var(--metal)" stroke-width="1">
+          <circle cx="150" cy="170" r="40"/>
+          <g id="teethA"></g>
+        </g>
+        <g class="mv-gear-b" style="transform-origin:262px 210px;" fill="none" stroke="var(--metal)" stroke-width="1">
+          <circle cx="262" cy="210" r="28"/>
+        </g>
+        <g class="mv-gear-c" style="transform-origin:190px 270px;" fill="none" stroke="var(--ink-dim)" stroke-width="1">
+          <circle cx="190" cy="270" r="20"/>
+        </g>
+        <circle cx="150" cy="170" r="4" fill="var(--metal-bright)"/>
+        <circle cx="262" cy="210" r="3" fill="var(--metal-bright)"/>
+        <circle cx="190" cy="270" r="3" fill="var(--ink-dim)"/>
+      </svg>
+      <div class="movement-copy">
+        <h3 class="display-huge">PRECISION<br>IN EVERY<br>SECOND.</h3>
+        <p class="movement-quote serif-accent">&ldquo;Every second is a statement of precision.&rdquo;</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== 04 — COLLECTION ===================== -->
+  <section id="collection" class="section">
+    <div class="pin-stage collection-stage">
+      <div class="collection-heading">
+        <span class="eyebrow">The Collection</span>
+        <h3 class="serif-accent">Four expressions of time.</h3>
+      </div>
+      <div class="collection-track">
+
+        <div class="watch-card">
+          <svg class="wc-visual" viewBox="0 0 300 300"><circle cx="150" cy="150" r="118" fill="none" stroke="var(--ink)" stroke-width="1.25"/><circle cx="150" cy="150" r="100" fill="none" stroke="var(--hairline)" stroke-width="1"/><g style="transform-origin:150px 150px" transform="rotate(20)"><polygon points="150,150 141,96 150,80 159,96" fill="var(--ink)"/></g><g style="transform-origin:150px 150px" transform="rotate(-100)"><polygon points="150,150 143,66 150,50 157,66" fill="var(--metal-bright)"/></g><circle cx="150" cy="150" r="5" fill="var(--void)" stroke="var(--ink)" stroke-width="1.25"/></svg>
+          <div class="wc-model">The Meridian</div>
+          <div class="wc-type">Automatic</div>
+          <div class="wc-explore">Explore <span>&rarr;</span></div>
+        </div>
+
+        <div class="watch-card">
+          <svg class="wc-visual" viewBox="0 0 300 300"><circle cx="150" cy="150" r="118" fill="none" stroke="var(--ink)" stroke-width="1.25"/><rect x="120" y="120" width="60" height="60" fill="none" stroke="var(--hairline)" stroke-width="1"/><g style="transform-origin:150px 150px" transform="rotate(60)"><polygon points="150,150 141,96 150,80 159,96" fill="var(--ink)"/></g><g style="transform-origin:150px 150px" transform="rotate(160)"><polygon points="150,150 143,66 150,50 157,66" fill="var(--metal-bright)"/></g><circle cx="150" cy="150" r="5" fill="var(--void)" stroke="var(--ink)" stroke-width="1.25"/></svg>
+          <div class="wc-model">The Sovereign</div>
+          <div class="wc-type">Automatic</div>
+          <div class="wc-explore">Explore <span>&rarr;</span></div>
+        </div>
+
+        <div class="watch-card">
+          <svg class="wc-visual" viewBox="0 0 300 300"><circle cx="150" cy="150" r="118" fill="none" stroke="var(--ink)" stroke-width="1.25"/><circle cx="150" cy="150" r="92" fill="none" stroke="var(--hairline)" stroke-width="1"/><g style="transform-origin:150px 150px" transform="rotate(-40)"><polygon points="150,150 141,96 150,80 159,96" fill="var(--ink)"/></g><g style="transform-origin:150px 150px" transform="rotate(80)"><polygon points="150,150 143,66 150,50 157,66" fill="var(--metal-bright)"/></g><circle cx="150" cy="150" r="5" fill="var(--void)" stroke="var(--ink)" stroke-width="1.25"/></svg>
+          <div class="wc-model">The Aurelia</div>
+          <div class="wc-type">Quartz</div>
+          <div class="wc-explore">Explore <span>&rarr;</span></div>
+        </div>
+
+        <div class="watch-card">
+          <svg class="wc-visual" viewBox="0 0 300 300"><circle cx="150" cy="150" r="118" fill="none" stroke="var(--ink)" stroke-width="1.25"/><circle cx="150" cy="150" r="104" fill="none" stroke="var(--hairline)" stroke-width="1"/><g style="transform-origin:150px 150px" transform="rotate(140)"><polygon points="150,150 141,96 150,80 159,96" fill="var(--ink)"/></g><g style="transform-origin:150px 150px" transform="rotate(10)"><polygon points="150,150 143,66 150,50 157,66" fill="var(--metal-bright)"/></g><circle cx="150" cy="150" r="5" fill="var(--void)" stroke="var(--ink)" stroke-width="1.25"/></svg>
+          <div class="wc-model">The Estate</div>
+          <div class="wc-type">Automatic</div>
+          <div class="wc-explore">Explore <span>&rarr;</span></div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== 05 — DETAILS ===================== -->
+  <section id="details">
+    <div class="detail-panel" data-detail="case">
+      <div class="detail-visual"><svg viewBox="0 0 500 300"><path d="M40,150 C40,80 120,40 250,40 C380,40 460,80 460,150 C460,220 380,260 250,260 C120,260 40,220 40,150 Z" fill="none" stroke="var(--hairline-strong)" stroke-width="1"/><circle cx="250" cy="150" r="70" fill="none" stroke="var(--metal)" stroke-width="1"/></svg></div>
+      <div class="detail-copy"><span class="eyebrow">01 &nbsp;/&nbsp; Case</span><h3 class="display-huge">CRAFTED<br>TO BE<br>NOTICED.</h3></div>
+    </div>
+    <div class="detail-panel" data-detail="dial">
+      <div class="detail-visual"><svg viewBox="0 0 500 300"><circle cx="250" cy="150" r="120" fill="none" stroke="var(--hairline-strong)" stroke-width="1"/><g stroke="var(--metal)" stroke-width="1"><line x1="250" y1="50" x2="250" y2="72"/><line x1="250" y1="228" x2="250" y2="250"/><line x1="150" y1="150" x2="172" y2="150"/><line x1="328" y1="150" x2="350" y2="150"/></g></svg></div>
+      <div class="detail-copy"><span class="eyebrow">02 &nbsp;/&nbsp; Dial</span><h3 class="display-huge">DEPTH,<br>NOT<br>DECORATION.</h3></div>
+    </div>
+    <div class="detail-panel" data-detail="crown">
+      <div class="detail-visual"><svg viewBox="0 0 500 300"><circle cx="200" cy="150" r="90" fill="none" stroke="var(--hairline-strong)" stroke-width="1"/><rect x="284" y="128" width="46" height="44" rx="6" fill="none" stroke="var(--metal)" stroke-width="1.25"/><line x1="330" y1="150" x2="360" y2="150" stroke="var(--metal)" stroke-width="1"/></svg></div>
+      <div class="detail-copy"><span class="eyebrow">03 &nbsp;/&nbsp; Crown</span><h3 class="display-huge">TURNED<br>BY<br>HAND.</h3></div>
+    </div>
+    <div class="detail-panel" data-detail="bracelet">
+      <div class="detail-visual"><svg viewBox="0 0 500 300"><g fill="none" stroke="var(--metal)" stroke-width="1">
+        <rect x="60" y="120" width="70" height="60" rx="8"/>
+        <rect x="145" y="120" width="70" height="60" rx="8"/>
+        <rect x="230" y="120" width="70" height="60" rx="8"/>
+        <rect x="315" y="120" width="70" height="60" rx="8"/>
+      </g></svg></div>
+      <div class="detail-copy"><span class="eyebrow">04 &nbsp;/&nbsp; Bracelet</span><h3 class="display-huge">LINKED,<br>LIKE<br>MOMENTS.</h3></div>
+    </div>
+  </section>
+
+  <!-- ===================== 06 — SIGNATURE MOMENT ===================== -->
+  <section id="signature" class="section">
+    <div class="pin-stage signature-stage">
+      <div class="sig-dial">
+        <svg viewBox="0 0 400 400" style="width:100%;height:100%;">
+          <circle cx="200" cy="200" r="150" fill="none" stroke="var(--hairline-strong)" stroke-width="1"/>
+          <circle cx="200" cy="200" r="118" fill="none" stroke="var(--hairline)" stroke-width="1"/>
+          <g class="sig-hand-hour" style="transform-origin:200px 200px;">
+            <polygon points="200,200 186,140 200,116 214,140" fill="var(--ink)"/>
+          </g>
+          <g class="sig-hand-min" style="transform-origin:200px 200px;">
+            <polygon points="200,200 190,80 200,54 210,80" fill="var(--metal-bright)"/>
+          </g>
+          <circle cx="200" cy="200" r="6.5" fill="var(--void)" stroke="var(--ink)" stroke-width="1.5"/>
+        </svg>
+        <div class="sig-word n1">Precision</div>
+        <div class="sig-word n2">Style</div>
+        <div class="sig-word n3">Legacy</div>
+        <div class="sig-word n4">Time</div>
+        <div class="sig-final-logo"><img src="public/images/logo-light.png" alt="YASSINE Watch Est"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== 07 — ABOUT ===================== -->
+  <section id="about" class="section">
+    <div class="about-inner">
+      <h3 class="display-huge">MORE THAN<br>TIME.</h3>
+      <p>YASSINE Watch Est brings distinctive watches and timeless style to the Bekaa, Lebanon.</p>
+    </div>
+  </section>
+
+  <!-- ===================== LOCATION ===================== -->
+  <section id="location" class="section">
+    <div class="location-grid">
+      <div class="location-left">
+        <span class="eyebrow">Visit</span>
+        <h3 class="display-huge">BEKAA<br>LEBANON</h3>
+        <dl class="location-details">
+          <div><dt>Address</dt><dd>Main Street, Bekaa Valley, Lebanon</dd></div>
+          <div><dt>Phone</dt><dd>+961 00 000 000</dd></div>
+          <div><dt>Instagram</dt><dd>@yassine.watch.est</dd></div>
+          <div><dt>WhatsApp</dt><dd>+961 00 000 000</dd></div>
+        </dl>
+      </div>
+      <div class="location-map"><span class="pin"></span></div>
+    </div>
+  </section>
+
+  <!-- ===================== FINAL ===================== -->
+  <section id="final" class="section">
+    <div class="final-logo"><img src="public/images/logo-light.png" alt="YASSINE Watch Est"></div>
+    <div class="final-tagline">Time Continues.</div>
+    <div class="final-loc">Bekaa &middot; Lebanon</div>
+    <footer class="site-footer">
+      <span>&copy; <span id="year"></span> YASSINE Watch Est</span>
+      <span>Est. Bekaa, Lebanon</span>
+    </footer>
+  </section>
+
+</main>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>
